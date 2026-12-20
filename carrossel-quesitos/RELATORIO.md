@@ -58,7 +58,7 @@ Identidade usada nas duas versões (extraída da landing publicada, **não** de 
 
 **Slide 7 — CTA** (foto + logo)
 > **Quesitos técnicos se constroem com medicina.**
-> Elaboração de quesitos · Acompanhamento de perícia · Parecer técnico
+> Quesitos · Acompanhamento de perícia · Parecer técnico
 > **[Fale com a gente pelo link da bio]**
 > Dr. Carlos Andrade · CRM 84893 · RQE 55788 · Diretor Técnico
 > *Conteúdo informativo. A análise depende dos documentos de cada caso; nenhum resultado processual é garantido.*
@@ -132,7 +132,7 @@ Leitura feita só no modo leitura; **nada foi alterado no site**. O conteúdo da
 2. **SP e MG × território nacional.** A meta-descrição do site diz "advogados e empresas em SP e MG", mas o texto da landing diz "Atendimento em todo o território nacional". Vale padronizar. O carrossel não cita região.
 3. **Depoimento com "êxitos das causas"** (Dr. Volney): o trecho "foi essencial para os êxitos das causas… é a melhor no que diz respeito a laudos" pode ser questionado à luz das normas do CFM sobre publicidade médica (depoimento sobre resultado ou superioridade). Sugiro rever no site.
 4. **Brand Kit:** não existe Brand Kit da EvidentiaMed no Canva; só há os kits "Mandaqui". Usei a paleta e o logo do site. Se quiser, dá para montar o Brand Kit com esses valores.
-5. **Ajuste fino no Canva (opcional):** no slide 7, a palavra "técnico" de "Parecer técnico" quebra sozinha na segunda linha; no slide 1, o recorte da foto corta levemente o topo da cabeça. Ambos se corrigem em segundos no editor.
+5. **Ajustes no Canva: feitos.** O slide 7 agora traz "Quesitos · Acompanhamento de perícia · Parecer técnico" em uma linha, e a foto da capa foi reenquadrada (cabeça e barba inteiras).
 6. **Link da bio:** confirmar se a bio do @capericias aponta para www.evidentiamed.com.br (de preferência com UTM, por exemplo `?utm_source=instagram&utm_medium=bio&utm_campaign=carrossel_quesitos`).
 7. Nada foi publicado no Instagram e nada foi alterado no Wix.
 8. **Arquivos locais:** os PNGs e este relatório estão na pasta do projeto, mas ainda não foram enviados (commit/push) ao GitHub. O contêiner da sessão é temporário, então vale baixar os arquivos ou pedir o commit.
